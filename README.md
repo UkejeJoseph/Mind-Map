@@ -1,2 +1,2 @@
 # Mind-Map
-Imported from vishxly/Mind-Map
+Source: vishxly/Mind-Map
